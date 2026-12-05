@@ -120,9 +120,13 @@ Time Management · Problem Solving · Communication · Teamwork & Collaboration 
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lasandri&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+[![Followers](https://img.shields.io/github/followers/Lasandri?style=for-the-badge&logo=github&label=Followers&color=7C3AED)](https://github.com/Lasandri)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lasandri&layout=compact&theme=tokyonight&hide_border=true&langs_count=6)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake.svg">
+  <img src="./dist/github-contribution-grid-snake.svg" alt="GitHub contribution graph for Lasandri" width="100%">
+</picture>
 
 </div>
 
