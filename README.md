@@ -134,10 +134,10 @@ Time Management · Problem Solving · Communication · Teamwork & Collaboration 
 
 ## Connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-lasandri--me.vercel.app-7C3AED?style=flat-square&logo=vercel&logoColor=white)](https://lasandri-me.vercel.app/)
 [![Email](https://img.shields.io/badge/Email-lasandrie.nayona%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:lasandrie.nayona@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lasandri--silva-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/lasandri-silva)
 [![GitHub](https://img.shields.io/badge/GitHub-Lasandri-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Lasandri)
-
 ---
 
 <div align="center">
